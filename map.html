@@ -1,0 +1,14 @@
+<!doctype html>
+<html lang="id"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Map | SpotUIN</title><link rel="stylesheet" href="css/style.css">
+<link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css" crossorigin="">
+</head><body>
+<header class="topbar"><a class="brand" href="index.html"><span class="brand-icon">●</span> SpotUIN</a><nav><a href="index.html">Home</a><a class="active" href="map.html">Map</a><a href="about.html">About</a><a href="login.html">Login</a></nav></header>
+<main class="page">
+  <h1>Explore Study Spots</h1><p class="lead">Temukan tempat terbaik untuk belajar dan berdiskusi di lingkungan kampus.</p>
+  <form class="searchbar map-search" id="map-search"><span>⌕</span><input id="search-input" placeholder="Cari tempat belajar..." aria-label="Cari tempat belajar"><button type="submit">Cari</button></form>
+  <div class="filters" id="filters"><button class="filter active" data-filter="Semua">All</button><button class="filter" data-filter="Library">Library</button><button class="filter" data-filter="Outdoor">Outdoor</button><button class="filter" data-filter="Discussion">Discussion</button></div>
+  <div class="map-layout"><section class="spot-list"><p class="small-heading" id="spot-count">Study Spots</p><div id="map-cards"></div></section><section class="map-panel"><div id="map"></div><p class="map-caption">Interactive Map • Pilih marker untuk melihat detail lokasi</p></section></div>
+  <p class="notice">Catatan: titik lokasi pada peta baru akan tampil setelah koordinat hasil observasi dimasukkan ke <code>js/data.js</code>.</p>
+</main><footer>© 2026 StudySpot Campus — A Web Programming Project by Kelompok 2.</footer>
+<script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js" crossorigin=""></script><script src="js/data.js"></script><script src="js/map.js"></script></body></html>
