@@ -721,3 +721,86 @@ footer {
     line-height: 1.7;
     color: var(--ink);
 }
+
+/* RESPONSIVE HAMBURGER NAVIGATION */
+
+/* Tombol hamburger: disembunyikan pada desktop */
+.menu-toggle {
+    display: none;
+    width: 42px;
+    height: 42px;
+    padding: 9px;
+    background: transparent;
+    border: 1px solid var(--green);
+    border-radius: 7px;
+    cursor: pointer;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    gap: 5px;
+}
+
+.menu-toggle span {
+    display: block;
+    width: 21px;
+    height: 2px;
+    background: var(--green);
+    border-radius: 5px;
+    transition: transform .2s, opacity .2s;
+}
+
+/* Tampilan HP */
+@media (max-width: 650px) {
+    .topbar {
+        flex-direction: row;
+        align-items: center;
+        justify-content: space-between;
+        position: sticky;
+    }
+
+    .menu-toggle {
+        display: flex;
+        flex-shrink: 0;
+    }
+
+    .topbar nav {
+        display: none;
+        position: absolute;
+        top: 100%;
+        left: 12px;
+        right: 12px;
+        width: auto;
+        flex-direction: column;
+        gap: 5px;
+        padding: 12px;
+        background: var(--cream);
+        border: 1px solid #c9c4b6;
+        border-radius: 10px;
+        box-shadow: 0 6px 15px rgba(0,0,0,.13);
+        z-index: 1001;
+    }
+
+    .topbar nav.open {
+        display: flex;
+    }
+
+    .topbar nav a {
+        display: block;
+        width: 100%;
+        padding: 12px;
+        font-size: 14px;
+    }
+
+    /* Animasi tombol ketika menu terbuka */
+    .menu-toggle.open span:nth-child(1) {
+        transform: translateY(7px) rotate(45deg);
+    }
+
+    .menu-toggle.open span:nth-child(2) {
+        opacity: 0;
+    }
+
+    .menu-toggle.open span:nth-child(3) {
+        transform: translateY(-7px) rotate(-45deg);
+    }
+}
