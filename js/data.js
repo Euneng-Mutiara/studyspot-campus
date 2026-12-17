@@ -121,5 +121,16 @@ const studySpots = [
         lat: -5.2041505588603565, 
         lng:  119.49570762805237 
     },
+    {
+        id: "gazebo fkik", name: "Gazebo FKIK",
+        category: ["Discussion", "Outdoor"],
+        type: "Outdoor",
+        mood: "Santai",
+        facilities: ["Outdoor", "Area Diskusi"],
+        description: "Area yang dapat digunakan untuk belajar atau berdiskusi, nongkrong, berteduh orang upacara.",
+        photo: 'images/gajebofkik.png',
+        lat: -5.205338,  
+        lng: 119.498720 
+    },
 ];
 // Isi lat dan lng dengan koordinat GPS/Google Maps hasil survei. Jangan menebak koordinat.
