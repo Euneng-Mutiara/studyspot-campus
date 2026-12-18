@@ -1,3 +1,4 @@
+
 <!doctype html>
 <html lang="id">
 
@@ -9,38 +10,76 @@
 </head>
 
 <body>
-    <header class="topbar"><a class="brand" href="index.html"><img src="images/logo-spotuin.webp" alt="SpotUIN" class="brand-logo"> SpotUIN</a>
- <nav>
-    <a href="index.html">Home</a>
-    <a href="map.html">Map</a>
-    <a href="favorite.html">Favorit</a>
-    <a class="active" href="about.html">About</a>
-    <a href="panduan.html">Panduan</a>
-</nav>
-    </header>
-    <main class="page">
-        <section class="about-banner">
-            <h1>About StudySpot Campus</h1>
-            <p>Mengenal lebih dekat platform pencarian tempat belajar mahasiswa UIN Alauddin Makassar.</p>
-        </section>
-        <h2>Tentang Kami</h2>
-        <p>StudySpot Campus merupakan website yang dirancang untuk membantu mahasiswa menemukan tempat belajar dan
-            berdiskusi yang nyaman di lingkungan kampus.</p>
-        <h2>Tujuan Kami</h2>
-        <div class="goal-grid">
-            <article>⌖<b>Mudah Menemukan Lokasi</b></article>
-            <article>▤<b>Mendukung Belajar</b></article>
-            <article>♧<b>Memudahkan Diskusi</b></article>
-        </div>
-        <h2>Tim Pengembang</h2>
-        <div class="team"><b>Kelompok 2 — SpotUIN</b>
-            <p>• Project Manager = Euneng Mutiara Munanda</p>
-            <p>• UI/UX Designer = Adilah Novrianzah</p>
-            <p>• Front-End Developer = Adilah Novrianzah, Euneng Mutiara Munanda, Andi Abd.Mudatsir</p>
-            <p class="notice">Silakan ganti daftar ini dengan nama dan peran anggota kelompok yang benar.</p>
-        </div>
-    </main>
-    <footer>© 2026 StudySpot Campus — A Web Programming Project by Kelompok 2.</footer>
-</body>
 
+<header class="topbar">
+    <a class="brand" href="index.html">
+        <img src="images/logo-spotuin.webp" alt="SpotUIN" class="brand-logo">
+        SpotUIN
+    </a>
+
+    <button
+        class="menu-toggle"
+        id="menu-toggle"
+        aria-label="Buka menu navigasi"
+        aria-expanded="false"
+        aria-controls="main-navigation"
+        type="button">
+        <span></span>
+        <span></span>
+        <span></span>
+    </button>
+
+    <nav id="main-navigation">
+        <a href="index.html">Home</a>
+        <a href="map.html">Map</a>
+        <a href="favorite.html">Favorit</a>
+        <a class="active" href="about.html">About</a>
+        <a href="panduan.html">Panduan</a>
+    </nav>
+</header>
+
+<main class="page">
+
+    <section class="about-banner">
+        <h1>About StudySpot Campus</h1>
+        <p>
+            Mengenal lebih dekat platform pencarian tempat belajar
+            mahasiswa UIN Alauddin Makassar.
+        </p>
+    </section>
+
+    <h2>Tentang Kami</h2>
+    <p>
+        StudySpot Campus merupakan website yang dirancang untuk
+        membantu mahasiswa menemukan tempat belajar dan berdiskusi
+        yang nyaman di lingkungan kampus.
+    </p>
+
+    <h2>Tujuan Kami</h2>
+
+    <div class="goal-grid">
+        <article>⌖<b>Mudah Menemukan Lokasi</b></article>
+        <article>▤<b>Mendukung Belajar</b></article>
+        <article>♧<b>Memudahkan Diskusi</b></article>
+    </div>
+
+    <h2>Tim Pengembang</h2>
+
+    <div class="team">
+        <b>Kelompok 2 — SpotUIN</b>
+
+        <p>• Project Manager = Euneng Mutiara Munanda</p>
+        <p>• UI/UX Designer = Adilah Novrianzah</p>
+        <p>• Front-End Developer = Andi Abd.Mudatsir, Muh. Ichsan Idris, Nurul Inayah Syahrir</p>
+    </div>
+
+</main>
+
+<footer>
+    © 2026 StudySpot Campus — A Web Programming Project by Kelompok 2.
+</footer>
+
+<script src="js/navigation.js"></script>
+
+</body>
 </html>

@@ -1,4 +1,3 @@
-
 <!DOCTYPE html>
 <html lang="id">
 <head>
@@ -11,20 +10,34 @@
 
 <header class="topbar">
     <a class="brand" href="index.html">
-        <img src="images/logo-spotuin.webp" alt="SpotUIN" class="brand-logo"> SpotUIN
+        <img src="images/logo-spotuin.webp" alt="SpotUIN" class="brand-logo">
+        SpotUIN
     </a>
 
-    <nav>
+    <button
+        class="menu-toggle"
+        id="menu-toggle"
+        aria-label="Buka menu navigasi"
+        aria-expanded="false"
+        aria-controls="main-navigation"
+        type="button">
+        <span></span>
+        <span></span>
+        <span></span>
+    </button>
+
+    <nav id="main-navigation">
         <a href="index.html">Home</a>
         <a href="map.html">Map</a>
         <a href="favorite.html">Favorit</a>
-        <a class="active" href="panduan.html">Panduan</a>
         <a href="about.html">About</a>
+        <a class="active" href="panduan.html">Panduan</a>
     </nav>
 </header>
 
 <main class="page">
     <h1>Panduan Penggunaan SpotUIN</h1>
+
     <p class="lead">
         Kenali cara menggunakan SpotUIN untuk menemukan tempat
         belajar di lingkungan UIN Alauddin Makassar.
@@ -82,5 +95,6 @@
     © 2026 SpotUIN — Study Spot Finder
 </footer>
 
+<script src="js/navigation.js"></script>
 </body>
 </html>

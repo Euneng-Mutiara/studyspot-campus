@@ -1,5 +1,7 @@
+
 <!doctype html>
 <html lang="id">
+
 <head>
     <meta charset="utf-8">
     <meta name="viewport" content="width=device-width, initial-scale=1">
@@ -8,36 +10,53 @@
 </head>
 
 <body>
-    <header class="topbar">
-        <a class="brand" href="index.html">
-            <img src="images/logo-spotuin.webp" alt="SpotUIN" class="brand-logo"> SpotUIN
-        </a>
 
-        <nav>
-            <a href="index.html">Home</a>
-            <a href="map.html">Map</a>
-            <a class="active" href="favorite.html">Favorit</a>
-            <a href="about.html">About</a>
-            <a href="panduan.html">Panduan</a>
-        </nav>
-    </header>
+<header class="topbar">
+    <a class="brand" href="index.html">
+        <img src="images/logo-spotuin.webp" alt="SpotUIN" class="brand-logo">
+        SpotUIN
+    </a>
 
-    <main class="page">
-        <h1>Tempat Favorit ♥</h1>
+    <button
+        class="menu-toggle"
+        id="menu-toggle"
+        aria-label="Buka menu navigasi"
+        aria-expanded="false"
+        aria-controls="main-navigation"
+        type="button">
+        <span></span>
+        <span></span>
+        <span></span>
+    </button>
 
-        <p class="lead">
-            Kumpulan tempat belajar yang kamu simpan.
-        </p>
+    <nav id="main-navigation">
+        <a href="index.html">Home</a>
+        <a href="map.html">Map</a>
+        <a class="active" href="favorite.html">Favorit</a>
+        <a href="about.html">About</a>
+        <a href="panduan.html">Panduan</a>
+    </nav>
+</header>
 
-        <div class="cards" id="favorite-cards"></div>
-    </main>
+<main class="page">
 
-    <footer>
-        © 2026 StudySpot Campus — A Web Programming Project by Kelompok 2.
-    </footer>
+    <h1>Tempat Favorit ♥</h1>
 
-    <script src="js/data.js"></script>
-    <script src="js/favorites.js"></script>
-    <script src="js/navigation.js"></script>
+    <p class="lead">
+        Kumpulan tempat belajar yang kamu simpan.
+    </p>
+
+    <div class="cards" id="favorite-cards"></div>
+
+</main>
+
+<footer>
+    © 2026 StudySpot Campus — A Web Programming Project by Kelompok 2.
+</footer>
+
+<script src="js/data.js"></script>
+<script src="js/favorites.js"></script>
+<script src="js/navigation.js"></script>
+
 </body>
 </html>

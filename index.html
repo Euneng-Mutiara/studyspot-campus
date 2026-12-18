@@ -1,3 +1,4 @@
+
 <!doctype html>
 <html lang="id">
 <head>
@@ -8,11 +9,11 @@
 </head>
 
 <body>
- 
+
 <header class="topbar">
     <a class="brand" href="index.html">
-    <img src="images/logo-spotuin.webp" alt="SpotUIN" class="brand-logo">
-    SpotUIN
+        <img src="images/logo-spotuin.webp" alt="SpotUIN" class="brand-logo">
+        SpotUIN
     </a>
 
     <button
@@ -36,46 +37,46 @@
     </nav>
 </header>
 
+<main>
+    <section class="hero">
+        <div class="hero-content">
+            <p class="eyebrow">STUDYSPOT CAMPUS • UIN ALAUDDIN</p>
 
-    <main>
-        <section class="hero">
-            <div class="hero-content">
-                <p class="eyebrow">STUDYSPOT CAMPUS • UIN ALAUDDIN</p>
+            <h1>Find Your<br>Perfect Study Spot.</h1>
 
-                <h1>Find Your<br>Perfect Study Spot.</h1>
+            <p class="lead">
+                Temukan tempat nyaman untuk belajar, berdiskusi,
+                dan menyelesaikan tugas di lingkungan kampus.
+            </p>
 
-                <p class="lead">
-                    Temukan tempat nyaman untuk belajar, berdiskusi,
-                    dan menyelesaikan tugas di lingkungan kampus.
-                </p>
+            <form class="searchbar" action="map.html">
+                <span>⌕</span>
+                <input
+                    name="q"
+                    placeholder="Cari tempat belajar..."
+                    aria-label="Cari tempat belajar">
+                <button type="submit">Cari</button>
+            </form>
+        </div>
+    </section>
 
-                <form class="searchbar" action="map.html">
-                    <span>⌕</span>
-                    <input
-                        name="q"
-                        placeholder="Cari tempat belajar..."
-                        aria-label="Cari tempat belajar">
-                    <button type="submit">Cari</button>
-                </form>
-            </div>
-        </section>
+    <section class="section">
+        <div class="section-heading">
+            <h2>RECOMMENDED STUDY SPOTS</h2>
+            <a href="map.html">View All →</a>
+        </div>
 
-        <section class="section">
-            <div class="section-heading">
-                <h2>RECOMMENDED STUDY SPOTS</h2>
-                <a href="map.html">View All →</a>
-            </div>
+        <div class="cards" id="home-cards"></div>
+    </section>
+</main>
 
-            <div class="cards" id="home-cards"></div>
-        </section>
-    </main>
+<footer>
+    © 2026 StudySpot Campus — A Web Programming Project by Kelompok 2.
+</footer>
 
-    <footer>
-        © 2026 StudySpot Campus — A Web Programming Project by Kelompok 2.
-    </footer>
+<script src="js/data.js"></script>
+<script src="js/app.js"></script>
+<script src="js/navigation.js"></script>
 
-    <script src="js/data.js"></script>
-    <script src="js/app.js"></script>
-    <script src="js/navigation.js"></script>
 </body>
 </html>

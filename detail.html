@@ -1,6 +1,7 @@
 
 <!doctype html>
 <html lang="id">
+
 <head>
     <meta charset="utf-8">
     <meta name="viewport" content="width=device-width, initial-scale=1">
@@ -9,30 +10,45 @@
 </head>
 
 <body>
-    <header class="topbar">
-        <a class="brand" href="index.html">
-            <img src="images/logo-spotuin.webp" alt="SpotUIN" class="brand-logo"> SpotUIN
-        </a>
 
-        <nav>
-            <a href="index.html">Home</a>
-            <a href="map.html">Map</a>
-            <a href="favorite.html">Favorit</a>
-            <a href="about.html">About</a>
-            <a href="panduan.html">Panduan</a>
-        </nav>
-    </header>
+<header class="topbar">
+    <a class="brand" href="index.html">
+        <img src="images/logo-spotuin.webp" alt="SpotUIN" class="brand-logo">
+        SpotUIN
+    </a>
 
-    <main class="page" id="detail-content">
-        <p>Memuat detail tempat...</p>
-    </main>
+    <button
+        class="menu-toggle"
+        id="menu-toggle"
+        aria-label="Buka menu navigasi"
+        aria-expanded="false"
+        aria-controls="main-navigation"
+        type="button">
+        <span></span>
+        <span></span>
+        <span></span>
+    </button>
 
-    <footer>
-        © 2026 StudySpot Campus — A Web Programming Project by Kelompok 2.
-    </footer>
+    <nav id="main-navigation">
+        <a href="index.html">Home</a>
+        <a href="map.html">Map</a>
+        <a href="favorite.html">Favorit</a>
+        <a href="about.html">About</a>
+        <a href="panduan.html">Panduan</a>
+    </nav>
+</header>
 
-    <script src="js/data.js"></script>
-    <script src="js/detail.js"></script>
-    <script src="js/navigation.js"></script>
+<main class="page" id="detail-content">
+    <p>Memuat detail tempat...</p>
+</main>
+
+<footer>
+    © 2026 StudySpot Campus — A Web Programming Project by Kelompok 2.
+</footer>
+
+<script src="js/data.js"></script>
+<script src="js/detail.js"></script>
+<script src="js/navigation.js"></script>
+
 </body>
 </html>

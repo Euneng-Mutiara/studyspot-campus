@@ -1,4 +1,9 @@
+
 @import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap');
+
+/* ==============================
+   VARIABEL WARNA
+============================== */
 
 :root {
     --green: #174f40;
@@ -7,6 +12,10 @@
     --ink: #173f35;
     --paper: #f8f7f1;
 }
+
+/* ==============================
+   RESET DAN DASAR
+============================== */
 
 * {
     box-sizing: border-box;
@@ -32,7 +41,9 @@ button {
     font-family: inherit;
 }
 
-/* NAVIGASI */
+/* ==============================
+   NAVIGASI
+============================== */
 
 .topbar {
     min-height: 64px;
@@ -56,6 +67,18 @@ button {
     gap: 9px;
     white-space: nowrap;
 }
+
+/* LOGO SPOTUIN */
+
+.brand-logo {
+    width: 40px;
+    height: 40px;
+    object-fit: contain;
+    border-radius: 50%;
+    vertical-align: middle;
+}
+
+/* Ikon lama, tetap disimpan jika masih digunakan */
 
 .brand-icon {
     width: 42px;
@@ -91,7 +114,9 @@ button {
     color: white;
 }
 
-/* TOMBOL UMUM */
+/* ==============================
+   TOMBOL UMUM
+============================== */
 
 button,
 .button-link,
@@ -111,7 +136,9 @@ button:active,
     transform: scale(.97);
 }
 
-/* HOME */
+/* ==============================
+   HOME
+============================== */
 
 .hero {
     min-height: 390px;
@@ -255,7 +282,9 @@ button:active,
     color: #e5e4d8;
 }
 
-/* HALAMAN UMUM */
+/* ==============================
+   HALAMAN UMUM
+============================== */
 
 .page {
     padding: 25px;
@@ -274,7 +303,9 @@ button:active,
     margin: 18px 0 8px;
 }
 
-/* PENCARIAN DAN FILTER PETA */
+/* ==============================
+   PENCARIAN DAN FILTER PETA
+============================== */
 
 .map-search {
     max-width: none;
@@ -305,7 +336,9 @@ button:active,
     color: white;
 }
 
-/* LAYOUT PETA */
+/* ==============================
+   LAYOUT PETA
+============================== */
 
 .map-layout {
     display: grid;
@@ -399,7 +432,9 @@ button:active,
     line-height: 1.6;
 }
 
-/* DETAIL */
+/* ==============================
+   DETAIL
+============================== */
 
 .detail-grid {
     display: grid;
@@ -481,13 +516,15 @@ button:active,
     font-size: 12px;
 }
 
-/* FAVORIT */
+/* ==============================
+   FAVORIT
+============================== */
 
 .favorite-empty {
     text-align: center;
     background: var(--paper);
     border-width: 90px;
-    padding: 60px ;
+    padding: 60px;
     border-radius: 10px;
 }
 
@@ -502,8 +539,9 @@ button:active,
     cursor: pointer;
 }
 
-
-/* ABOUT */
+/* ==============================
+   ABOUT
+============================== */
 
 .about-banner {
     text-align: center;
@@ -548,7 +586,9 @@ button:active,
     margin: 6px 0;
 }
 
-/* FOOTER */
+/* ==============================
+   FOOTER
+============================== */
 
 footer {
     text-align: center;
@@ -559,9 +599,12 @@ footer {
     border-top: 1px solid #c9c4b6;
 }
 
-/* RESPONSIVE TABLET DAN HP */
+/* ==============================
+   RESPONSIVE TABLET
+============================== */
 
 @media (max-width: 900px) {
+
     .map-layout {
         grid-template-columns: 230px minmax(0, 1fr);
     }
@@ -584,30 +627,31 @@ footer {
     }
 }
 
+/* ==============================
+   RESPONSIVE HP
+============================== */
+
 @media (max-width: 650px) {
+
     .topbar {
         padding: 8px 12px;
-        flex-direction: column;
-        align-items: flex-start;
+        flex-direction: row;
+        align-items: center;
+        justify-content: space-between;
     }
 
     .brand {
         font-size: 22px;
     }
 
-    .brand-icon {
+    .brand-logo {
         width: 36px;
         height: 36px;
     }
 
-    .topbar nav {
-        width: 100%;
-        gap: 4px;
-    }
-
-    .topbar nav a {
-        padding: 8px 10px;
-        font-size: 12px;
+    .brand-icon {
+        width: 36px;
+        height: 36px;
     }
 
     .hero {
@@ -690,7 +734,10 @@ footer {
     }
 }
 
-/* PANDUAN SPOTUIN */
+/* ==============================
+   PANDUAN SPOTUIN
+============================== */
+
 .guide-list {
     max-width: 850px;
     margin: 30px auto;
@@ -722,9 +769,12 @@ footer {
     color: var(--ink);
 }
 
-/* RESPONSIVE HAMBURGER NAVIGATION */
+/* ==============================
+   HAMBURGER NAVIGATION
+============================== */
 
-/* Tombol hamburger: disembunyikan pada desktop */
+/* Tombol hamburger disembunyikan pada desktop */
+
 .menu-toggle {
     display: none;
     width: 42px;
@@ -749,14 +799,9 @@ footer {
     transition: transform .2s, opacity .2s;
 }
 
-/* Tampilan HP */
+/* Tampilan hamburger pada HP */
+
 @media (max-width: 650px) {
-    .topbar {
-        flex-direction: row;
-        align-items: center;
-        justify-content: space-between;
-        position: sticky;
-    }
 
     .menu-toggle {
         display: flex;
@@ -792,6 +837,7 @@ footer {
     }
 
     /* Animasi tombol ketika menu terbuka */
+
     .menu-toggle.open span:nth-child(1) {
         transform: translateY(7px) rotate(45deg);
     }
@@ -803,12 +849,4 @@ footer {
     .menu-toggle.open span:nth-child(3) {
         transform: translateY(-7px) rotate(-45deg);
     }
-}
-
-.brand-logo {
-    width: 40px;
-    height: 40px;
-    object-fit: cover;
-    border-radius: 50%;
-    vertical-align: middle;
 }
